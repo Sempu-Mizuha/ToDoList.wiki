@@ -22,7 +22,7 @@ http://www.kurabeat.com/wordpress/java-アップデート後の-eclipse-設定�
 ただし、以下の点のみ注意して設定すること。
 
 - 1.2. JRE の型<br>
-資産管理等で複数開発する場合、人によってMacだったりWindowsだったり他だったりしてしまうので<br>
+資産管理等で複数開発する場合、人によってMacだったりWindowsだったりするので<br>
 「MacOS X VM」→「標準 VM」の方が良い
 
 <br><br><br><br><br>
@@ -39,4 +39,3 @@ http://honeycomware.hatenablog.jp/entry/2016/11/24/232340
 詳細は[[こちら|Tomcat-Environment-Construction]]を参照。
 
 <br><br><br><br><br>
-
