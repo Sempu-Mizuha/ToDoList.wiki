@@ -36,8 +36,7 @@ http://honeycomware.hatenablog.jp/entry/2016/11/24/232340
 ### Tomcatの環境を整える
 自分はWebプロジェクトの環境構築をよく行っているので追記。Javaしか興味なければいらない。<br>
 利用するTomcatを場合によっては再設定しないと意味不明な挙動を起こす場合があるのでメモ。<br>
-詳細は[[|]]を参照。
+詳細は[[こちら|Tomcat-Environment-Construction]]を参照。
 
 <br><br><br><br><br>
-
 
