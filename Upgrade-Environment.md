@@ -17,7 +17,7 @@
 以下のサイトがすごい使えそうなので載せておきます。<br>
 http://www.kurabeat.com/wordpress/java-アップデート後の-eclipse-設定変更-mac-os-x-10-10/
 
-** ※補足 **
+**※補足**<br>
 リンク先はMac専用ですが、Windowsでも基本は同じ。<br>
 ただし、以下の点のみ注意して設定すること。
 
