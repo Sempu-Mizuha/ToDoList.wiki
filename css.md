@@ -17,8 +17,12 @@
 
 #### 簡易利用説明方法
 以下にありました。実質は常に更新されていると思うし、<br>
-ある程度勉強すればより良い使い方もわかるかなと…。<br>
-http://www.atmarkit.co.jp/ait/articles/1403/19/news034.html
+ある程度勉強すればより良い使い方もわかるかなと…。
+
+- https://techacademy.jp/magazine/6270
+- http://www.atmarkit.co.jp/ait/articles/1403/19/news034.html
+
+上の方がわかりやすいです。
 
 #### 使えるもの
 web画面の雛形を勝手に作ってくれる。
@@ -30,6 +34,5 @@ https://teratail.com/questions/85932
 GPLに感染したくないので結構気を使っています。
 
 <br><br><br><br><br>
-
 
 
